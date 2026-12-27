@@ -2,10 +2,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=4000&pause=2500&color=8B949E&center=true&vCenter=true&width=300&lines=Lobotomite" alt="Lobotomite" />
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,cs,vscode,git,github,gitlab&theme=dark&perline=8" height="32" />
-</p>
-
 <br />
 
 <p align="center">
